@@ -1,0 +1,24 @@
+[project]
+name = "uav-pt-pipeline"
+version = "0.0.0"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "numpy>=1.26,<3",
+  "opencv-python>=4.9",
+  "tqdm>=4.66",
+  # Use the CUDA 13 wheels (required for RTX 5090 / sm_120).
+  "torch==2.10.0",
+  "torchvision==0.25.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu130" }
+torchvision = { index = "pytorch-cu130" }
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true

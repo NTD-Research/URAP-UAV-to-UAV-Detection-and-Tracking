@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Environments
+.venv/
+**/.venv/
+.uv/
+**/.uv/
+*.egg-info/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs / outputs
+artifacts/
+reports/
+**/runs/
+**/results_*/
+**/*.log
+**/*.out
+**/*.err
+
+# Large assets (do not commit)
+*.zip
+*.mov
+*.mp4
+*.avi
+*.mkv
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+*.tflite
+
+# Papers (copyrighted)
+doc/*.pdf
+doc/_texts/
+doc/_failed/
+doc/.venv/
+
+# AOT Winner: exclude bundled data/weights caches (code kept)
+papers/AICrowd_AOT_Challenge_Winner/**/data/
+papers/AICrowd_AOT_Challenge_Winner/**/.cache/
+papers/AICrowd_AOT_Challenge_Winner/**/models/

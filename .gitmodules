@@ -1,0 +1,15 @@
+[submodule "papers/TransVisDrone"]
+	path = papers/TransVisDrone
+	url = https://github.com/tusharsangam/TransVisDrone.git
+[submodule "papers/ESOD"]
+	path = papers/ESOD
+	url = https://github.com/alibaba/esod
+[submodule "papers/EDTC"]
+	path = papers/EDTC
+	url = https://github.com/xuefeng-zhu5/EDTC.git
+[submodule "Fast-and-Robust-UAV-to-UAV-Detection-and-Tracking"]
+	path = Fast-and-Robust-UAV-to-UAV-Detection-and-Tracking
+	url = https://github.com/PangYuanbo/Fast-and-Robust-UAV-to-UAV-Detection-and-Tracking.git
+[submodule "datasets/Drone-Detection"]
+	path = datasets/Drone-Detection
+	url = https://github.com/mwaseema/Drone-Detection.git

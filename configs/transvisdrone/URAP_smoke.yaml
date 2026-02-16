@@ -1,0 +1,21 @@
+# Minimal smoke-test dataset config for running TransVisDrone inference on a tiny URAP sample.
+#
+# This is intentionally small and is meant to validate that the repo runs end-to-end
+# on Windows + modern PyTorch/CUDA.
+
+path: artifacts/transvisdrone_smoke
+
+train: val/frames
+val: val/frames
+test: val/frames
+inference: val/frames
+
+video_root_path: artifacts/transvisdrone_smoke
+video_root_path_train: val/videos
+video_root_path_val: val/videos
+video_root_path_test: val/videos
+video_root_path_inference: val/videos
+
+nc: 1
+names: ['drone']
+

@@ -1,0 +1,478 @@
+[
+  {
+    "file": "4th Anti-UAV Challenge.pdf",
+    "pages": 5,
+    "hits": {
+      "ms": [
+        " erratic flight paths. Therefore, how to use computer vision and machine learning algorithms to perceive UAVs is a crucial part of the whole UAV-defense system. Traditional studies on computer vision and machine learning for UAV detection and tracking ",
+        "courages participants to develop intelligent computer vision and machine learning algorithms that can detect and track UAV targets in thermal infrared videos with high accuracy and strong robustness. Particularly, algorithms that can detect and track f",
+        "n thermal infrared videos with high accuracy and strong robustness. Particularly, algorithms that can detect and track fast-moving small UAVs (single-UAV or multi- UAV), especially multiple flying UAV objects, in complex environments (e.g., occlusion c"
+      ],
+      "vit": [
+        "d of UAVs to discuss the techniques and applications of tracking UAVs. Participants are invited to submit their original contributions, surveys, and case studies that address the UAV\u2019s detection and tracking issues. Award for Each Track 1st-Place: Certi"
+      ]
+    }
+  },
+  {
+    "file": "DrIFT Autonomous Drone Dataset with Integrated Real and Synthetic Data.pdf",
+    "pages": 11,
+    "hits": {
+      "ms": [
+        "ance of drone detection due to their impact on the drone\u2019s appearance in the scene. UDA aims to transfer knowledge from the source to the target domain, despite the lack of supervision in the target domain. This approach has gained popularity in applic",
+        "ing and superior capability in capturing DS. 4. Our uncertainty-aware UDA method outperforms state-of-the-art (SOTA) UDA methods for drone de- tection (Tab. 4). Dataset Target Real/Synt. PoV #DS [11] Multiple Real Gr. 0 [55] Single Real Gr. 0 [26] Sing",
+        "put image, respectively. In OD, after initial detections, the Non-Maximum Sup- pression (NMS) process [41] filters out redundant or sub- optimal detections. NMS first generates a set of candi- dates for each detection. These candidates are defined as a"
+      ],
+      "real-time": [
+        "2023. 3 [41] Shaoqing Ren, Kaiming He, Ross Girshick, and Jian Sun. Faster r-cnn: Towards real-time object detection with region proposal networks. Advances in neural information process- ing systems, 28, 2015. 4, 5 [42] \u00b4Agoston Rest\u00b4as. Drone applications f",
+        "2, 2022. 1, 3 [57] Fredrik Svanstr \u00a8om, Cristofer Englund, and Fernando Alonso-Fernandez. Real-time drone detection and tracking with visible, thermal and acoustic sensors. In 2020 25th International Conference on Pattern Recognition (ICPR) , pages 7265\u20137272."
+      ],
+      "edge": [
+        "ion due to their impact on the drone\u2019s appearance in the scene. UDA aims to transfer knowledge from the source to the target domain, despite the lack of supervision in the target domain. This approach has gained popularity in applications such as autonom",
+        "ained popularity in applications such as autonomous vehi- cles [19, 50, 51, 56] and other edge-AI, where DSs are com- mon, and supervised data is not guaranteed [13, 38]. UDA methods have also been employed extensively to address DSs in drone detection [",
+        "2.5. Unsupervised Domain Adaptation (UDA) UDA addresses domain shift by transferring knowledge from a labeled source domain to an unlabeled target do- main. UDA for object detection was first introduced by [8]. Many approaches in UDA have been introduced"
+      ],
+      "orin": [
+        "risic, Frano Petric, and Stjepan Bogdan. Sim2Air - Synthetic Aerial Dataset for UA V Monitoring. IEEE Robotics and Automation Letters , 7(2):3757\u20133764, Apr. 2022. 2, 3 [5] Widodo Budiharto, Andry Chowanda, Alexander Agung Santoso Gunawan, Edy Irwansyah, ",
+        "n, Pranav Aggarwal, Jongmoo Choi, and C-C Jay Kuo. A deep learning approach to drone monitoring. In2017 Asia-Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC), pages 686\u2013 691. IEEE, 2017. 1, 2, 3 [8] Yuhua Ch"
+      ],
+      "vit": [
+        "us use has raised safety concerns, such as the possibility of their use for malicious activities and collisions with other objects in the airspace [28, 58]. Achieving autonomous flight capabilities in challenging en- vironments, for individual and swarm",
+        "us flight capabilities in challenging en- vironments, for individual and swarm drones, is vital for various applications [25]. Ensuring the safety of such op- erations depends on the accurate and efficient processing of drone-related data. In particular"
+      ],
+      "yolo": [
+        "di Fekih, Achref Jarray, Wadi Boughanmi, Abdelaziz Kallel, and Zied Chtourou. An upgraded-yolo with object augmentation: Mini-uav de- tection under low-visibility conditions by improving deep neural networks. Operations Research Forum, 3(60):1\u201327, 2022. "
+      ],
+      "faster r-cnn": [
+        "ound real winter normal 34.4 73.7 0.5 29.0 2673 1242 1105 1694 0329 Table 2. DS impact on Faster R-CNN detector trained on source domain I or II in terms of AP, uncertainty, and D-ECE. The Faster R-CNN detector is validated on different target domains. Shaded ce",
+        "CNN detector trained on source domain I or II in terms of AP, uncertainty, and D-ECE. The Faster R-CNN detector is validated on different target domains. Shaded cells show the shifted element in each target domain. AP and D-ECE are reported BG-wise, although the",
+        " 116 103 468 390 477 4394 445 635 Table 3. Uncertainty Metrics Comparison: The network is Faster R-CNN trained on the Tab. 2\u2019s domain I. Each row shows the validation domain in which experiments have been done for the sky background. In each row, the uncertainty"
+      ],
+      "parameters": [
+        "on for DrIFT, the SHIFT [56] autonomous driv- ing dataset offers DSs across a spectrum of parameters, such as weather conditions, time of day, and density of vehicle and pedestrian, but does not investigate BG shifts. 2.3. Uncertainty Estimation Uncertainty es",
+        "or. D-ECE [32] was calculated by binning the confidence space as well as box coordination parameters space in which there are Nk equally distributed bins corresponding to the k-th dimen- sion, Ntotal = KY k=1 Nk. The goal of binning is to account for variation",
+        "ate list based on the highest IoU thresh- old. The standard deviation of the localization parameters and the entropy of the mean classification probabilities are calculated for each list. This technique includes MCDO- NMS-localization and MCDO-NMS-classificati"
+      ]
+    }
+  },
+  {
+    "file": "Event-based Tiny Object Detection A Benchmark Dataset and Baseline.pdf",
+    "pages": 10,
+    "hits": {
+      "ms": [
+        "aking anti-UA V technologies increasingly critical. Small Object Detection (SOD), which aims to accurately and real-time x[px] y[px] t[us] x[px] y[px] t[us] (b) Normal light (c) Low light(a) Bright light RGB cameraEvent camera x[px] y[px] t[us] x[px] y",
+        "real-world scenarios. Their ability to encode motion as sparse spatio-temporal event streams inherently avoids data redundancy and preserves \ufb01ne-grained details of high-speed objects, even in challenging illumination. Despite this potential, the follow",
+        "learning, while background clutter degrades detection performance and increases false alarms. Second, current event-based methods [7, 26] often convert events into synchronized im- age representations for frame-based detection. This disrupts the contin"
+      ],
+      "real-time": [
+        "ologies increasingly critical. Small Object Detection (SOD), which aims to accurately and real-time x[px] y[px] t[us] x[px] y[px] t[us] (b) Normal light (c) Low light(a) Bright light RGB cameraEvent camera x[px] y[px] t[us] x[px] y[px] t[us] x[px] y[px] t[us]",
+        ", 2024. 2, 3 [19] Jakub Mandula, Jonas K\u00fchne, Luca Pascarella, and Michele Magno. Towards real-time fast unmanned aerial vehicle de- tection using dynamic vision sensors. In 2024 IEEE Interna- tional Instrumentation and Measurement Technology Con- ference (I2",
+        " works, 172:107148, 2020. 1 [29] Henri Rebecq, Timo Horstschaefer, and Davide Scaramuzza. Real-time visual-inertial odometry for event cameras using keyframe-based nonlinear optimization. In BMVC, 2017. 3 [30] Shaoqing Ren, Kaiming He, Ross Girshick, and Jian"
+      ],
+      "edge": [
+        " superiority of our method and providing a benchmark for future research in EVSOD. Acknowledgement: This work was supported by the Y oung Elite Scientist Sponsorship Program by China Asso- ciation for Science and Technology (NO.YESS20240427). 7216 Refer"
+      ],
+      "xavier": [
+        " segmentation. In CVPR, pages 3996\u20134006, 2024. 2, 7, 8 [3] Ryad Benosman, Charles Clercq, Xavier Lagorce, Sio-Hoi Ieng, and Chiara Bartolozzi. Event-based visual \ufb02ow. IEEE Trans. Neural Networks and Learning Systems , 25(2):407\u2013 417, 2013. 3 [4] Lo\u00efc Cordo"
+      ],
+      "transformer": [
+        "survey. 44(1):154\u2013180, 2020. 1 [7] Mathias Gehrig and Davide Scaramuzza. Recurrent vision transformers for object detection with event cameras. In CVPR, pages 13884\u201313893, 2023. 1, 2, 3, 6, 7 [8] Mathias Gehrig, Willem Aarents, Daniel Gehrig, and Davide Scaramu",
+        "24] Y ansong Peng, Y ueyi Zhang, Zhiwei Xiong, Xiaoyan Sun, and Feng Wu. Get: group event transformer for event-based vision. In ICCV, pages 6038\u20136048, 2023. 2, 6, 7 [25] Y ansong Peng, Hebei Li, Y ueyi Zhang, Xiaoyan Sun, and Feng Wu. Scene adaptive sparse tra",
+        "5] Y ansong Peng, Hebei Li, Y ueyi Zhang, Xiaoyan Sun, and Feng Wu. Scene adaptive sparse transformer for event-based object detection. In CVPR, pages 16794\u201316804, 2024. 6, 7 [26] Etienne Perot, Pierre De Tournemire, Davide Nitti, Jonathan Masci, and Amos Siron"
+      ],
+      "yolo": [
+        "c object de- tection methods (i.e., SSD [ 16], Faster RCNN [ 30], De- formable DETR [51], YOLOV10 [37]), 6 event based meth- ods (i.e., RVT [ 7], SAST [ 25], GET [ 24], RED [ 26], EMS-YOLO [ 34], Spike-YOLO [ 17]), and 3 point cloud segmentation-based me",
+        "V10 [37]), 6 event based meth- ods (i.e., RVT [ 7], SAST [ 25], GET [ 24], RED [ 26], EMS-YOLO [ 34], Spike-YOLO [ 17]), and 3 point cloud segmentation-based methods (i.e., KPConv, RandLA-Net, COSeg). We convert events within a 50 ms time window into eve",
+        " based meth- ods (i.e., RVT [ 7], SAST [ 25], GET [ 24], RED [ 26], EMS-YOLO [ 34], Spike-YOLO [ 17]), and 3 point cloud segmentation-based methods (i.e., KPConv, RandLA-Net, COSeg). We convert events within a 50 ms time window into event frames [ 20] as"
+      ],
+      "faster r-cnn": [
+        "ptimization. In BMVC, 2017. 3 [30] Shaoqing Ren, Kaiming He, Ross Girshick, and Jian Sun. Faster r-cnn: Towards real-time object detection with region proposal networks. IEEE transactions on pattern analysis and machine intelligence, 39(6):1137\u20131149, 2016. 2, 6,"
+      ],
+      "detr": [
+        "ased generic object de- tection methods (i.e., SSD [ 16], Faster RCNN [ 30], De- formable DETR [51], YOLOV10 [37]), 6 event based meth- ods (i.e., RVT [ 7], SAST [ 25], GET [ 24], RED [ 26], EMS-YOLO [ 34], Spike-YOLO [ 17]), and 3 point cloud segmentati",
+        "25.2M 2113 Faster RCNN [30] TPAMI 2016 Event Count No 26.93 29.68 27.39 689.68 41.2M 3962 DETR [51] ICLR 2020 Event Count No 30.35 33.63 31.64 631.37 39.8M 3136 YOLOV10-S [37] NIPS 2025 Event Count No 32.55 33.39 32.18 589.67 7.3M 1627 EMS-YOLO [34] ICCV",
+        "3 [51] Xizhou Zhu, Weijie Su, Lewei Lu, Bin Li, Xiaogang Wang, and Jifeng Dai. Deformable detr: Deformable transformers for end-to-end object detection. In ICLR, 2020. 2, 6, 7 7218 "
+      ],
+      "params": [
+        "rt methods. Methods Publications Event Rep. Temporal IoU (%)\u2191 ACC (%)\u2191 Pd(%)\u2191 Fa(10^-4)\u2193 #Params. Runtime(ms) SSD [16] ECCV 2016 Event Count No 25.31 28.56 26.31 486.63 25.2M 2113 Faster RCNN [30] TPAMI 2016 Event Count No 26.93 29.68 27.39 689.68 41.2M 39",
+        ". Ablation study on framework scheme and loss function. GDSC PA Lstc IoU \u2191 ACC \u2191 Pd\u2191 Fa\u2193 #Params. 51.36 60.21 71.94 4.81 5.6M /enc-33 52.73 62.64 73.12 4.28 3.8M /enc-3351.26 59.53 71.67 4.31 5.8M /enc-3353.07 61.01 74.13 3.66 5.6M /enc-33/enc-3353.62 64.0",
+        "e 4. The in\ufb02uence of the number of branches in GDSC block. #Branches IoU \u2191 ACC \u2191 Pd\u2191 Fa\u2193 #Params. 1 50.21 62.36 73.65 2.97 5.6M 2 51.41 64.16 75.21 2.53 4.5M 3 53.52 64.27 76.66 2.01 4.3M 4 55.18 65.02 77.53 1.63 4.0M 5 53.12 64.31 76.53 2.11 3.8M Table 5."
+      ],
+      "parameters": [
+        "nt the segmenta- tion label and prediction result of the event, respectively. \u03b3 is a hyperparameters to control the in\ufb02uence of spatiotem- poral correlations. w stc is the spatiotemporal correlation weight of each event, which is de\ufb01ned as: wstc(p)= sigmoid( \u2211",
+        " their best performance on the validation set and evaluate them on the test set. The hyperparameters k, \u03c4, and \u03b3of the STC loss are set to 3, 5, and 2, respectively. All models were implemented with PyTorch on a single NVIDIA RTX 3090 GPU. 5.2. Benchmark Compa",
+        "ty of our proposed loss function. In addition, we explore the se- lection of optimal hyperparameters for the STC loss. For more details, please refer to the supplementary material. 6. Discussion and Limitations Although our EV -UA V accurately replicates real-"
+      ]
+    }
+  },
+  {
+    "file": "Evidential Detection and Tracking Collaboration New Problem, Benchmark and Algorithm for Robust Anti-UAV System.pdf",
+    "pages": 17,
+    "hits": {
+      "fps": [
+        "mal infrared camera in a resolution of 640 \u00d7 512 at a frame rate of 25 frames per second (fps). Fig. 1(a-c) illustrates the comparison of our AntiUA V600 and existing datasets, where our dataset is much more challenging in (1) complex backgrounds, (2) s",
+        "Net [20], GOT10K [13] and COCO [17]. The inference speed of the proposed EDTC is about 35 fps. The \u03b1 and \u03b2 in Eq. 1 are set to 0.2 and 0.3, respectively. More implementation details and settings are provided in the supplementary material. B. Comparative"
+      ],
+      "ms": [
+        " as a strong baseline for future research. Extensive experiments show our method outperforms SOTA approaches and validate the ability of AntiUA V600 to enhance UA V perception performance due to its large scale and complexity. Our dataset, pretrained m",
+        "ssitates continuously detecting and tracking UA V targets in real-time complex video streams without relying on the first-frame UA V template which in contrast is a prerequisite for previous works [12], [15], [36]. However, existing anti-UA V datasets ",
+        "n over Union (IoU) score with a penalty item is developed, to evaluate the anti-UA V systems\u2019 ability to localize UA V targets and predicting their absence in video streams. The AntiUA V600 opens practical and challenging research directions that can n"
+      ],
+      "real-time": [
+        "orld anti-UA V tasks ( i.e. complex scenes, indeterminate-appear and -reappear UA Vs, and real-time UA V surveillance). In this paper, we first formulate a new and practical anti-UA V problem featuring the UA Vs perception in complex scenes without prior UA V",
+        "V information. This task necessitates continuously detecting and tracking UA V targets in real-time complex video streams without relying on the first-frame UA V template which in contrast is a prerequisite for previous works [12], [15], [36]. However, existi",
+        " real-world anti-UA V systems, posing a challenge for the application of UA V tracking in real-time UA V surveillance. To advance the research of anti-UA V task and support their real-world applications, we formulate a new anti-UA V problem: continuously dete"
+      ],
+      "edge": [
+        "-UA V dataset, dubbed AntiUA V600, and a novel evaluation metric. To the best of our knowledge, the AntiUA V600 is currently the largest UA V dataset in computer vision. It contains 600 thermal infrared video sequences with over 720K densely annotated fr"
+      ],
+      "orin": [
+        "cy violations is an increasing issue and highly limits their broader applications, underscoring the critical importance of UA V perception and defense (anti-UA V). Still, previous works have simplified such an anti-UA V task as a tracking problem, where ",
+        "wn and unknown data. The learned predictive uncertainty can be utilized as a confidence scoring function to identify out-of-distribution samples. For anti-drone systems, determining whether a local tracker effectively tracks a drone target and switching ",
+        "ing uncertainty is crucial for anti-UA V 9 systems, as the uncertainty can be used as a scoring function for judging tracking results. Hence, we propose an evidential head to evaluate the evidence of the prediction, as depicted in Fig. 4. Inspired by the"
+      ],
+      "transformer": [
+        "ects the initial UA V target, then a tracking method tracks the detected UA V . We select transformer-based, Siamese-based and filter-based trackers, including OSTrack [32], MixFormer [6], ToMP [18], Stark [31], KeepTrack [19], SiamCAR [11] and DiMP [3], and co",
+        "Mengchen Liu, Xiyang Dai, Lu Yuan, and Lei Zhang. Cvt: Introducing convolutions to vision transformers. In ICCV, pages 22\u201331, 2021. [30] Xueli Xie, Jianxiang Xi, Xiaogang Yang, Ruitao Lu, and Wenxin Xia. Stftrack: Spatio-temporal-focused siamese network for inf",
+        "1] Bin Yan, Houwen Peng, Jianlong Fu, Dong Wang, and Huchuan Lu. Learning spatio-temporal transformer for visual tracking. In ICCV, pages 10448\u201310457, 2021. [32] Botao Ye, Hong Chang, Bingpeng Ma, Shiguang Shan, and Xilin Chen. Joint feature learning and relati"
+      ],
+      "yolo": [
+        "videos for training and 21 videos for evaluation. In this challenge, the best methods are YOLOv5-based detectors, with additional modeling tricks to boost the performance. Besides, the DUT Anti- UA V [36] dataset presents 10K visible images for UA V dete",
+        "ets\u2019 presence can result in high costs in practical applications. 7 (a) Detection Branch (YOLO)Entire Image Patch Embedding Corner Head Evidential Head (b) Tracking Branch Template Search Region Patch Embedding Patch Embedding Relevance Decoupling Mul",
+        " prior first-frame UA V presence, we propose to first use a UA V-specific detector, i.e., YOLOv5s model in Fig. 3(a), to detect global UA Vs throughout the videos. Once the UA V target is detected, our EDTC can smoothly switch to the local tracking branc"
+      ],
+      "parameters": [
+        "antees a non-negative value for the output evidence. Besides, the Dirichelet distribution parameters \u03b1i are related to the evidence as \u03b1i = ei + 1 and the Dirichelet strength is defined as Si = PK k=1 eik. In the inference stage, the probability of the k-th cl",
+        "etection and tracking enables us to use the detector and the proposed tracker best. Hyper-parameters Analysis. The thresholds of predictive uncertainty \u03b8eh are analysed. The impact of the thresholds \u03b8eh is presented in the Figure 5. The evidential head produce"
+      ]
+    }
+  },
+  {
+    "file": "Multi-Modal UAV Detection, Classification and Tracking Algorithm -- Technical Report for CVPR 2024 UG2 Challenge.pdf",
+    "pages": 9,
+    "hits": {
+      "ms": [
+        " recent years, there has been a significant surge in re- search focused on anti-UA V systems. Despite this interest, the majority of existing systems operate on a single-modal basis. The UG2+ Challenge at CVPR 2024 aims to push the boundaries by requir",
+        "search focused on anti-UA V systems. Despite this interest, the majority of existing systems operate on a single-modal basis. The UG2+ Challenge at CVPR 2024 aims to push the boundaries by requiring participants to develop a novel multi-modal anti-UA V",
+        "ty of existing systems operate on a single-modal basis. The UG2+ Challenge at CVPR 2024 aims to push the boundaries by requiring participants to develop a novel multi-modal anti-UA V system. This challenge involves the joint estimation of UA V 3D traje"
+      ],
+      "real-time": [
+        "Li, Panfeng Li, Qikai Yang, and Edward Wong. Confidence trigger detection: Ac- celerating real-time tracking-by-detection systems. arXiv preprint arXiv:1902.00615, 2024. 2 [10] Zhicheng Ding, Panfeng Li, Qikai Yang, Siyang Li, and Qingtian Gong. Regional styl",
+        "ce, 32(1), 2018. 2 [16] Mingrui Li, Jiaming He, Guangan Jiang, and Hongyu Wang. Ddn-slam: Real-time dense dynamic neural im- plicit slam with joint semantic encoding. arXiv preprint arXiv:2401.01545, 2024. 2 [17] Mingrui Li, Jingwei Huang, Lei Sun, Aaron Xuxi",
+        "and Hong- Yuan Mark Liao. Yolov7: Trainable bag-of-freebies sets new state-of-the-art for real-time object detectors. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) , pages 7464\u20137475, 2023. 2 [39] Chien-Yao Wang, I"
+      ],
+      "edge": [
+        "nterest (ROI) cropping, and keyframe selection is proposed. Our system integrates cutting-edge classifi- cation techniques and sophisticated post-processing steps to boost accuracy and robustness. The designed pose estimation pipeline incorporates three ",
+        "ncluding color similarity, motion blur, sun glare, small objects, incomplete objects, and edge distortion of fish-eye camera. In Fig.6, we visualize example sequences of point cloud measurements. In Fig.6 (a), we observe the co-existence of measurements ",
+        "altitudes due to insufficient resolution. Motion BlurColor Similarity Sun Glare Too SmallEdge Distortion Incomplete Figure 5. Some corner case in images. \uff08a\uff09 \uff08b\uff09 \uff08c\uff09 \u2022 Ground Truth \u2022 Peripheral Lidar \u2022 Conic Lidar \u2022 Radar x y x y x y z z z Fi"
+      ],
+      "transformer": [
+        "8] are also used in 3D tracking method to further improve the accuracy. Additionally, the transformer-based algorithms [22, 23] for multi-object tracking could be adapted for UA V detec- tion scenarios. These algorithms [37], originally from the field of natura",
+        " Previous sequential tasks usually extend the model through the temporal axis or employ a transformer archi- tecture. However, for the MMAUD dataset, most frames do not provide valid information as mentioned above. There- fore, we adopt the following strategy t",
+        "linear model for bias correction. Specifi- cally, we use a third-order polynomial feature transformer to expand the three-dimensional coordinates into a 24- dimensional feature space. We then perform linear regres- sion to delineate the relationship between the"
+      ],
+      "yolo": [
+        "on systems utilize neural networks to process visual data from cameras. Mod- els from the YOLO series [13, 38, 39] exhibit high accu- racy in bounding box classification and regression. Liu. [25] propose a enhance detection and classification methdos us-",
+        "ing, and keyframe LSTM Sequence fusionCamera Conic LIDAR Confidence ranking EfficientNetYOLOv9 Peripheral LIDAR Multimodal Sensor Data UAV Type Classification Mmwave Radar UAV Pose Estimation Real sequence ROI Keyframes Initial results Final UAV ty",
+        ". Overview of multi-modal UA V classification and tracking framework. selection utilizing YOLOv9-e, classification, and post- processing. 3.1.1 Sequence Fusion Based on Feature Similarity We have formulated two assumptions to guide the construc- tion of "
+      ]
+    }
+  },
+  {
+    "file": "SimD3 A Synthetic drone Dataset with Payload and Bird Distractor Modeling for Robust Detection.pdf",
+    "pages": 11,
+    "hits": {
+      "ms": [
+        "super- vision for small-object drone detection and that Yolov5m+C3b consistently outperforms the baseline across in-domain and cross- dataset evaluations. These findings highlight the utility of SimD3 for training and benchmarking robust drone detectio",
+        "under diverse and challenging conditions. Keywords\u2014Aerial Surveillance, Attention Mechanisms, Drone Detection, Small Object Detection, Synthetic Dataset, Unmanned Aerial Vehicles, YOLOv5 DATAAVAILABILITY The dataset will be made publicly available upon",
+        "reation of complex environments suitable for vision-based learning tasks [6]. Such platforms allow precise control over scene parameters, including lighting, weather, and time of day, which are difficult to systematically capture in real-world settings"
+      ],
+      "real-time": [
+        "ference strategies, such as SAG-YOLOv5s [12], as well as lightweight models optimized for real-time aerial surveillance, including EDGS-YOLOv8 [13]. Recent surveys consistently identify small target size, extreme viewpoints, and changing illumination as persi",
+        "ekhar, G. Vinod, and R. Shukla, \u201cYolovn-cbi: A lightweight and efficient architecture for real-time detection of small uavs,\u201d 2025. [Online]. Available: https://arxiv.org/abs/2512.18046 10 / 11 SimD3:Simulated Drone Detection Dataset [18] H. Yan, X. Kong, T. ",
+        "., \u201cToe-yolo: Accurate and efficient detection of tiny objects in uav imagery,\u201dJournal of Real-Time Image Processing, vol. 1, pp. 1\u201318, 2025. [Online]. Available: https://link.springer.com/article/10.1007/s11554-025-01770-3 [19] B. Zou, W. Li, and Z. Chen, \u201cC"
+      ],
+      "edge": [
+        " clutter, while Non-VFX and Weather subsets include labeled birds To the best of our knowledge, no publicly available synthetic dataset for vision-based drone detection explicitly includes both labeled bird objects and unlabeled bird-like distractors wit",
+        "table performance degradation compared to clear- weather scenes, primarily due to reduced edge sharpness and increased background ambiguity. This highlights the im- portance of weather-aware training data and robust feature representations for reliable a"
+      ],
+      "orin": [
+        "amera-based surveil- lance. A. Vision-Based Drone Detection Early vision-based drone monitoring systems relied on hand-crafted features and traditional tracking pipelines, which were often ineffective in complex backgrounds and for small, fast-moving tar",
+        "based drone detection. Chen et al. [8] proposed one of the earliest CNN- based drone monitoring systems using visible-light imagery, combining detection and tracking to handle small drones in cluttered scenes, and introduced the widely used USC Drone dat",
+        "uity. In particular, S-UA V-T and related datasets focus primarily on drone-to-drone monitoring scenarios and do not model non-drone aerial objects such as birds [34]. While SynDroneVision extends synthetic data generation to surveillance-style viewpoint"
+      ],
+      "transformer": [
+        " [29] S. Jamil, M. S. Abbas, and A. M. Roy, \u201cDistinguishing malicious drones using vision transformer,\u201dAI, vol. 3, no. 2, pp. 260\u2013273, 2022. [30] A. Coluccia, A. Fascista, L. Sommer, A. Schumann, A. Dimou, and D. Zarpalas, \u201cThe drone-vs-bird detection grand cha"
+      ],
+      "vit": [
+        "ivacy, and safety have increased, particularly due to unauthorized or malicious drone activity [1]. As a result, reliable drone detection has become an important research problem. Among various sensing modalities, vision-based ap- proaches using cameras",
+        "cross multiple drone datasets, highlighting both performance gains and significant sensitivity to domain shifts. To better ad- dress challenges specific to drone detection, several drone- tailored architectures have been proposed, focusing on small- obj",
+        " altitudes, and motion trajectories relative to drones to simulate realistic airspace activity and introduce hard negative examples. To further enhance realism, we employ Niagara-based vi- sual effects [40] to simulate bird flocks in selected scenes. Th"
+      ],
+      "yolo": [
+        "\u25e6 six-camera rig. Using SimD3, we conduct an extensive experimental evaluation within the YOLOv5 detection framework, including an attention-enhanced variant termed Yolov5m+C3b, where standard bottleneck-based C3 blocks are replaced with C3b modules. Mod",
+        "ion within the YOLOv5 detection framework, including an attention-enhanced variant termed Yolov5m+C3b, where standard bottleneck-based C3 blocks are replaced with C3b modules. Models are evaluated on synthetic data, combined synthetic and real data, and ",
+        "how that SimD3 provides effective super- vision for small-object drone detection and that Yolov5m+C3b consistently outperforms the baseline across in-domain and cross- dataset evaluations. These findings highlight the utility of SimD3 for training and be"
+      ],
+      "faster r-cnn": [
+        " More recent approaches build upon general-purpose object detection architectures such as Faster R-CNN, SSD, and particularly the YOLO family. Isaac-Medina et al. [11] pro- vided a comprehensive benchmark of deep detectors across multiple drone datasets, highlig"
+      ],
+      "flops": [
+        "s and parameters, the computational overhead remains modest, with an increase of only2.9 GFLOPs. This trade-off is acceptable given the observed gains, especially for small and distant drone targets. 8 / 11 SimD3:Simulated Drone Detection Dataset Figure 6",
+        " the SimD3 dataset Model Dataset Precision Recall mAP@0.5 mAP@0.5:0.95 Layers Params (M) GFLOPs Yolov5m SimD3 0.9627 0.9306 0.9611 0.8362 378 35.25 48.9 Yolov5m+C3b SimD30.9820 0.9557 0.9754 0.8774707 46.00 51.8 Figure 7: C3b Block To assess real-world ge"
+      ],
+      "gflops": [
+        "rs and parameters, the computational overhead remains modest, with an increase of only2.9 GFLOPs. This trade-off is acceptable given the observed gains, especially for small and distant drone targets. 8 / 11 SimD3:Simulated Drone Detection Dataset Figure 6",
+        "n the SimD3 dataset Model Dataset Precision Recall mAP@0.5 mAP@0.5:0.95 Layers Params (M) GFLOPs Yolov5m SimD3 0.9627 0.9306 0.9611 0.8362 378 35.25 48.9 Yolov5m+C3b SimD30.9820 0.9557 0.9754 0.8774707 46.00 51.8 Figure 7: C3b Block To assess real-world ge"
+      ],
+      "params": [
+        "lov5m+C3b on the SimD3 dataset Model Dataset Precision Recall mAP@0.5 mAP@0.5:0.95 Layers Params (M) GFLOPs Yolov5m SimD3 0.9627 0.9306 0.9611 0.8362 378 35.25 48.9 Yolov5m+C3b SimD30.9820 0.9557 0.9754 0.8774707 46.00 51.8 Figure 7: C3b Block To assess re"
+      ],
+      "parameters": [
+        "able for vision-based learning tasks [6]. Such platforms allow precise control over scene parameters, including lighting, weather, and time of day, which are difficult to systematically capture in real-world settings. Despite these advantages, models trained s",
+        "high-fidelity rendering and control over camera sensors, object motion, and environmental parameters. To improve scene diversity and generalization, we lever- age multiple environments sourced from the Unreal Engine Marketplace [37]. These environments represe",
+        "hronized virtual cameras cam0, cam1, cam2, cam3, cam4, cam5 each with identical intrinsic parameters and a horizontal field-of-view of60 \u25e6 mounted on a rigid rig. The cameras are uniformly distributed in azimuth, providing full360 \u25e6 panoramic coverage of the s"
+      ]
+    }
+  },
+  {
+    "file": "SynDroneVision A Synthetic Dataset for Image-Based Drone Detection.pdf",
+    "pages": 11,
+    "hits": {
+      "ms": [
+        "errestrial Infrastructures, German Aerospace Center (DLR), Germany 2Working Group Algorithms for Computer Vision, Imaging and Data Analysis, University of Applied Sciences Darmstadt, Germany {tamara.lenhard, kai.franke, tobias.koch }@dlr.de, andreas.we",
+        "orithms for Computer Vision, Imaging and Data Analysis, University of Applied Sciences Darmstadt, Germany {tamara.lenhard, kai.franke, tobias.koch }@dlr.de, andreas.weinmann@h-da.de Abstract Developing robust drone detection systems is often con- strai",
+        "s.koch }@dlr.de, andreas.weinmann@h-da.de Abstract Developing robust drone detection systems is often con- strained by the limited availability of large-scale anno- tated training data and the high costs associated with real-world data collection. Howe"
+      ],
+      "real-time": [
+        "ion primarily leverage single-stage DL algorithms, which offer an optimal balance between real-time performance and precision. A majority of methodologies employ vari- ants of the You Only Look Once (YOLO) models, includ- ing YOLOv3, YOLOv5, and YOLOv8, eithe",
+        "23. 2 [18] Mohamed Elsayed, Mohamed Reda, Ahmed S. Mashaly, and Ahmed S. Amein. Review on Real-Time Drone Detection Based on Visual Band Electro-Optical (EO) Sensor. In 10th International Conference on Intelligent Computing and In- formation Systems, pages 57"
+      ],
+      "edge": [
+        "ifically, replication padding is employed to ex- tend the image boundaries by duplicating edge pixel values. 3.4. Composition For the generation of SynDroneVision, four to thirteen distinct camera positions are established per environment (cf. Table 2). ",
+        "2(15), 2022. 2 [33] Aboli Marathe, Deva Ramanan, Rahee Walambe, and Ke- tan V . Kotecha. WEDGE: A Multi-Weather Autonomous Driving Dataset Built from Generative Vision-Language Models. In Proceedings of the IEEE/CVF Conference on Computer Vision and Patt"
+      ],
+      "orin": [
+        "risic, Frano Petric, and Stjepan Bogdan. Sim2Air - Synthetic Aerial Dataset for UA V Monitoring. IEEE Robotics and Automation Letters , 7(2):3757\u20133764, 2022. 1, 2, 3, 5 [7] Michael J. Black, Priyanka Patel, Joachim Tesch, and Jin- long Yang. BEDLAM: A Sy",
+        " Pranav Aggarwal, Jongmoo Choi, and C.-C. Jay Kuo. A Deep Learning Approach to Drone Monitoring. In Asia-Pacific Signal and Information Processing Association Annual Summit and Conference, pages 686\u2013691, 2017. 2, 3 [10] Codex Laboratories LLC. Welcome to",
+        "Wang, Yueru Chen, Jongmoo Choi, and C.-C. Jay Kuo. Towards Visible and Thermal Drone Monitoring with Con- volutional Neural Networks. Asia-Pacific Signal and Infor- mation Processing Association Transactions on Signal and Information Processing, 8, 2018."
+      ],
+      "transformer": [
+        " aerial entities (e.g., birds) [11, 32], and the mitigation of camouflage ef- fects [30]. Transformer-based approaches offer an effective, albeit less frequently employed, alternative to traditional de- tection techniques [26]. Training drone detection models p"
+      ],
+      "vit": [
+        "tems is crucial to mitigate the risks associated with unauthorized or malicious drone activities. Combining optical sensors, specifically cameras, with advanced deep learning (DL) techniques represents a highly promising and economically efficient detec"
+      ],
+      "yolo": [
+        "taset\u2019s effec- tiveness, we perform a comparative analysis across a se- lection of recent YOLO detection models. Our findings demonstrate that SynDroneVision is a valuable resource for real-world data enrichment, achieving notable enhance- ments in model",
+        "e and precision. A majority of methodologies employ vari- ants of the You Only Look Once (YOLO) models, includ- ing YOLOv3, YOLOv5, and YOLOv8, either in their origi- nal configurations [6, 37] or with custom modifications [24, 30, 32]. Architectural inn",
+        "y of methodologies employ vari- ants of the You Only Look Once (YOLO) models, includ- ing YOLOv3, YOLOv5, and YOLOv8, either in their origi- nal configurations [6, 37] or with custom modifications [24, 30, 32]. Architectural innovations typically seek to"
+      ],
+      "flops": [
+        "ta configurations. The SynDroneVision dataset is abbreviated as SDV . YOLO Layers Param. GFLOPs Training Data Evaluation on DUT Anti-UA V (M) (B) SDV (Ours) DUT Anti-UA V mAP \u2191 FNR \u2193 FDR \u2193 (synthetic) (real) @0.25 @0.5 @0.5-0.95 v8m 295 25.85 79.1 \u2713 \u2013 0.6"
+      ],
+      "gflops": [
+        "ata configurations. The SynDroneVision dataset is abbreviated as SDV . YOLO Layers Param. GFLOPs Training Data Evaluation on DUT Anti-UA V (M) (B) SDV (Ours) DUT Anti-UA V mAP \u2191 FNR \u2193 FDR \u2193 (synthetic) (real) @0.25 @0.5 @0.5-0.95 v8m 295 25.85 79.1 \u2713 \u2013 0.6"
+      ],
+      "parameters": [
+        "(Lumen-based) implementation of lighting and reflections. Further details on illumination parameters are provided in the supplementary material. 3.3. Post-Processing To further increase the data diversity, a subset of ran- domly selected images undergoes post-",
+        "v9e, a re- duced batch size of 32 is employed due to memory limi- tations. All other hyperparameters and augmentation tech- niques follow their default configurations specified in [47]. Model performance is evaluated using the DUT Anti-UA V test set [53], UA V",
+        "plified in more complex architectures character- ized by an increased number of trainable parameters (e.g., cf. YOLOv8m vs. YOLOv8l, Table 4). The most effective performance is achieved with YOLOv9e. A comparison between models trained exclusively on ei- ther "
+      ]
+    }
+  },
+  {
+    "file": "TransVisDrone Spatio-Temporal Transformer for Vision-based Drone-to-Drone Detection in Aerial Videos.pdf",
+    "pages": 8,
+    "hits": {
+      "fps": [
+        "odules in both stages, it requires large computational resources. Second, Low throughput/ FPS : the framework takes multiple over- lapping crops from a single frame and processes them indi- vidually. It also utilizes connected component analysis and an ",
+        "can be seen at the precision-recall curve in Fig. 3. Methods AP-NPS [13] AP-FLDrones [24] FPS SCRDet-H [45] 0.65 0.52 SCRDet-R [45] 0.61 0.52 FCOS [46] 0.83 0.62 Mask-RCNN [16] 0.89 0.68 17.55 MEGA [47] 0.83 0.65 SLSA [48] 0.46 0.61 De-DETR [18] 0.76 10",
+        " from 1280 to 640, it only costs 3% absolute drop in AP while gaining 250% in throughput (FPS). Methods AP Precision Recall fps Image@640 0.91 0.90 0.84 87.71 Image@800 0.92 0.88 0.88 57.14 Image@1280 0.95 0.92 0.91 24.6 TABLE IV: Ablation of Frame reso"
+      ],
+      "throughput": [
+        " datasets (Average Precision@0.5IOU): NPS 0.95, FLDrones 0.75, and AOT 0.80, and a higher throughput than previous meth- ods. We also demonstrate its deployment capability on edge devices and its usefulness in detecting drone-collision (en- counter). Project: ",
+        "d background, occlusion, etc. Apart from these challenges, computational efficiency (i.e. throughput) is highly desirable since most drones need to process the data on edge-computing resources. There are a few standard object detection methods such as Mask-RCN",
+        " attention modules in both stages, it requires large computational resources. Second, Low throughput/ FPS : the framework takes multiple over- lapping crops from a single frame and processes them indi- vidually. It also utilizes connected component analysis an"
+      ],
+      "ms": [
+        "n (computer vision) point of view, drone visual feed can be used to address various problems such as human action recognition [2]\u2013[6], behavioral understanding [7], ground ob- ject detection and tracking [8], [9], etc. Apart from the above ground objec",
+        "Drone detection has a more challenging nature compared to standard object detection problems. The major challenges are: First, small-sized object (drone) : in the cap- tured aerial videos, typical target drones are only 0.07% of the frame-size [13], wh",
+        " target drones are only 0.07% of the frame-size [13], whereas in standard detection problems, the object size is about 20% [14], [15]. Second, Movement of target drones can be fast and erratic which often blurs video frames and make it difficult to det"
+      ],
+      "real-time": [
+        "o-end optimization, and have complex multi-stage pipelines, making them less suitable for real-time deployment on edge devices. In this work, we propose a simple yet effective framework, TransVisDrone, that provides an end-to- end solution with higher computa",
+        " to [19]. In the spirit of tackling the challenges of [10], [19] and other prior work for real-time applications, we propose a new framework: spatio-temporal TRANSformer for VISion-based DRONE-to-Drone Detection (TransVisDrone). We propose a simple end-to-end",
+        "ever, their visual computing is based on optical flow which is computationally slow for a real-time system. Also, their work is not demonstrated on real-world datasets. Rozantsev et al. [24] propose a sptio-temporal(ST) cube that can combine 2 the spatial & m"
+      ],
+      "edge": [
+        "have complex multi-stage pipelines, making them less suitable for real-time deployment on edge devices. In this work, we propose a simple yet effective framework, TransVisDrone, that provides an end-to- end solution with higher computational efficiency. ",
+        "gher throughput than previous meth- ods. We also demonstrate its deployment capability on edge devices and its usefulness in detecting drone-collision (en- counter). Project: https://tusharsangam.github.io/ TransVisDrone-project-page/ I. I NTRODUCTION Dr",
+        "iency (i.e. throughput) is highly desirable since most drones need to process the data on edge-computing resources. There are a few standard object detection methods such as Mask-RCNN [16], YOLO [17], and De-DETR [18] which can be employed to detect dron"
+      ],
+      "jetson": [
+        " data. V. T ACKLING REAL -WORLD DRONE CHALLENGES A. Deployment for edge-computing: NVIDIA Jetson Xavier To show the deployment capability of our model on edge-computing devices, we use NVIDIA Jetson Xavier NX Fig. 4: Tradeoff for performance AP@0.5IoU vs T",
+        "r To show the deployment capability of our model on edge-computing devices, we use NVIDIA Jetson Xavier NX Fig. 4: Tradeoff for performance AP@0.5IoU vs Through- put (FPS) : Our method TransVisDrone consistently outper- forms prior works under different in",
+        "ave demonstrated that it is suitable to be deployed on edge-computing devices like NVIDIA Jetson Xavier NX and useful to detect drone encounters (collisions). We will make our code repository publicly avail- able. Since our model is capable of learning spa"
+      ],
+      "tensorrt": [
+        "6 CPU cores. Our 640 resolution model obtains the real-time fps of 33 without any complex TensorRT optimizations & keeping the board temperature well below 50 \u25e6c. B. False Positive Per Image (FPPI) In real autonomous flight applications, low false positives "
+      ],
+      "xavier": [
+        "V. T ACKLING REAL -WORLD DRONE CHALLENGES A. Deployment for edge-computing: NVIDIA Jetson Xavier To show the deployment capability of our model on edge-computing devices, we use NVIDIA Jetson Xavier NX Fig. 4: Tradeoff for performance AP@0.5IoU vs Through-",
+        "ow the deployment capability of our model on edge-computing devices, we use NVIDIA Jetson Xavier NX Fig. 4: Tradeoff for performance AP@0.5IoU vs Through- put (FPS) : Our method TransVisDrone consistently outper- forms prior works under different input res",
+        "onstrated that it is suitable to be deployed on edge-computing devices like NVIDIA Jetson Xavier NX and useful to detect drone encounters (collisions). We will make our code repository publicly avail- able. Since our model is capable of learning spatio-tem"
+      ],
+      "swin": [
+        "ncy. We uti- lize CSPDarkNet-53 network to learn object-related spatial features and VideoSwin model to improve drone detection in challenging scenarios by learning spatio-temporal depen- dencies of drone motion. Our method achieves state-of-the- art per",
+        "VisDrone). We propose a simple end-to-end framework based on CSP-DarkNet53 [20] and Video-Swin transformer [21]. Our overall framework is shown in Fig. 2. First, a clip is sampled from the flight video within a temporal window and processed through stoch",
+        "video temporal information, drone features of a short video clip are passed through Video-Swin model to learn the spatio- temporal dependencies among them. The final output is obtained through standard detection head and non-maximum suppression operation"
+      ],
+      "transformer": [
+        "TransVisDrone: Spatio-Temporal Transformer for Vision-based Drone-to-Drone Detection in Aerial Videos Tushar Sangam1\u2020, Ishan Rajendrakumar Dave 1, Waqas Sultani 2 and Mubarak Shah 1 Abstract\u2014 Drone-to-d",
+        " other prior work for real-time applications, we propose a new framework: spatio-temporal TRANSformer for VISion-based DRONE-to-Drone Detection (TransVisDrone). We propose a simple end-to-end framework based on CSP-DarkNet53 [20] and Video-Swin transformer [21]",
+        "one). We propose a simple end-to-end framework based on CSP-DarkNet53 [20] and Video-Swin transformer [21]. Our overall framework is shown in Fig. 2. First, a clip is sampled from the flight video within a temporal window and processed through stochastic tempor"
+      ],
+      "videoswin": [
+        "ficiency. We uti- lize CSPDarkNet-53 network to learn object-related spatial features and VideoSwin model to improve drone detection in challenging scenarios by learning spatio-temporal depen- dencies of drone motion. Our method achieves state-of-the- art per",
+        "tention mechanism. Considering the ability to deploy on edge-computing devices, we choose VideoSwin instead of a full self-attention-based transformer. III. M ETHOD The proposed method is based on the following three insights: First, to tackle the large varia",
+        "e and motion blur. Therefore, these multi-scale spatial features are fed to corresponding VideoSwin [21] branches to learn spatio-temporal dependencies. Figure 2 shows three different VideoSwin [21] branches being applied at three dif- ferent feature scales. "
+      ],
+      "vit": [
+        "te, I. R. Dave, Y . S. Rawat, and M. Shah, \u201cGabriella: An online system for real-time activity detection in untrimmed security videos,\u201d in 2020 25th International Conference on Pattern Recognition (ICPR) . IEEE, 2021, pp. 4237\u20134244. [5] I. Dave, Z. Sche"
+      ],
+      "yolo": [
+        "ting resources. There are a few standard object detection methods such as Mask-RCNN [16], YOLO [17], and De-DETR [18] which can be employed to detect drones in a drone video. However, since they do not exploit the temporal dynamics of the video, they per",
+        "s functions To optimize our framework, we utilize standard loss func- tions introduced by YOLO [17], which are: (1) objectness loss (2) classification loss, and (3) localization loss. The feature map g(f (Ix,y,t)) is considered as a S \u00d7 S grid, and in ea",
+        "rior work [19], we start the training from publicly available pretrained model weights of yolov5l [42] on MS-COCO [43]. For the non-maximum suppression module, we set IoU threshold at 0.6 and the confidence threshold at 0.001. Our codebase can be found o"
+      ],
+      "detr": [
+        "ere are a few standard object detection methods such as Mask-RCNN [16], YOLO [17], and De-DETR [18] which can be employed to detect drones in a drone video. However, since they do not exploit the temporal dynamics of the video, they perform at a sub-opti",
+        " [46] 0.83 0.62 Mask-RCNN [16] 0.89 0.68 17.55 MEGA [47] 0.83 0.65 SLSA [48] 0.46 0.61 De-DETR [18] 0.76 10.69 VisTR [49] 0.66 1.6 yolov5-tph [39] 0.92 0.69 25 Dogfight [19] 0.89 0.72 1.0 Ours 0.95 0.75 24.6 TABLE I: Drone-to-drone detection results on N",
+        " , 2016, pp. 779\u2013 788. [18] X. Zhu, W. Su, L. Lu, B. Li, X. Wang, and J. Dai, \u201cDeformable detr: Deformable transformers for end-to-end object detection,\u201d arXiv preprint arXiv:2010.04159, 2020. [19] M. W. Ashraf, W. Sultani, and M. Shah, \u201cDogfight: Detect"
+      ],
+      "cspdarknet": [
+        " that provides an end-to- end solution with higher computational efficiency. We uti- lize CSPDarkNet-53 network to learn object-related spatial features and VideoSwin model to improve drone detection in challenging scenarios by learning spatio-temporal depen- ",
+        " in the loss of fine geometrical details required for small object detection. Thus we use CSPDarknet53 [36] which doesn\u2019t downscale features by the common max-pooling operation & produces multi- scale features using spatial pyramid pooling block SPP [37]. Each",
+        "PP [37]. Each frame sampled at the end of the TCA III-A module is then passed through the CSPDarknet53 [36] backbone and we obtain multi-scale ( P3, P4, P5) spatial features for each frame in the clip samples. C. Spatio-Temporal Transformer Spatial features ob"
+      ],
+      "darknet": [
+        "at provides an end-to- end solution with higher computational efficiency. We uti- lize CSPDarkNet-53 network to learn object-related spatial features and VideoSwin model to improve drone detection in challenging scenarios by learning spatio-temporal depen- ",
+        "to-Drone Detection (TransVisDrone). We propose a simple end-to-end framework based on CSP-DarkNet53 [20] and Video-Swin transformer [21]. Our overall framework is shown in Fig. 2. First, a clip is sampled from the flight video within a temporal window and p",
+        "t transformations. The transformed clip is flattened across time dimension and fed to CSP-DarkNet53 to obtain spatial features in each frame. Finally, to exploit video temporal information, drone features of a short video clip are passed through Video-Swin "
+      ]
+    }
+  },
+  {
+    "file": "Visible and Clear Finding Tiny Objects in Difference Map (SR-TOD).pdf",
+    "pages": 18,
+    "hits": {
+      "ms": [
+        "cts with diminutive dimensions is known as tiny object detection. According to setting in MS COCO [32], an object qualifies assmall if it occupies an area equal to or less than 32\u00d732 pixels. The AI-TOD benchmark [51] refines this definition and categor",
+        " Cascade R-CNN [6].a shows the entire image. To demonstrate the effect more clearly, b zooms in on the local region in the red box.c shows the visual heatmap of the corresponding region in the feature map of FPN P2.d is the reconstructed image.e is the",
+        "tectors. 4 B. Cao et al. Furthermore, we collected a new anti-UAV dataset, named DroneSwarms, which is a typical tiny object detection scenario under various complex back- grounds and lighting conditions. Our DroneSwarms has the smallest average size ("
+      ],
+      "real-time": [
+        "arXiv:1804.02767 (2018) 42. Ren, S., He, K., Girshick, R., Sun, J.: Faster r-cnn: Towards real-time object detection with region proposal networks. NeurIPS28, 91\u201399 (2015) 43. Rodriguez-Ramos, A., Rodriguez-Vazquez, J., Sampedro, C., Campoy, P.: Adaptive inat"
+      ],
+      "edge": [
+        " have undergone significant information loss, which in turn provides potential prior knowledge for detecting tiny objects. Therefore, we subtract the original image from the self-reconstructed image to construct a difference map, as shown in Fig. 1. We f",
+        " mechanism to identify areas of significant information loss and leverage this prior knowledge to improve tiny object detection performance. Anti-UAV Dataset.Drones, due to their tiny size and low cost among other features, are widely used in inspection ",
+        " technology is very well suited for the application of tiny object detection. To our knowledge, there are three publicly available visible light anti-UAV datasets in the current field. MAV-VID [43] consists of 64 video sequences containing a single drone"
+      ],
+      "orin": [
+        "R-TOD registers a substantial performance gain of 2.3 points in both APvt and APt, underscoring the pronounced efficacy of our method in detecting tiny objects. Furthermore, within the Cascade R- CNN framework, Cascade R-CNN with SR-TOD exceeds RFLA by 1",
+        "ade R-CNN w/ SR-TOD surpasses RFLA by 1.3 points in APvt and by 0.6 points in APt, underscoring the substantial impact of our method on tiny object detection within the AI-TOD dataset [51]. Our method outperforms HANet [21] on most metrics (e.g., AP: 22."
+      ],
+      "transformer": [
+        "ods, our method achieves consistent improvements. We have also conducted experiments with transformer- based detectors on the DroneSwarms dataset. Due to the slow convergence speed of transformer-based detectors, the schedule for Deformable-DETR [64] is set to ",
+        "sformer- based detectors on the DroneSwarms dataset. Due to the slow convergence speed of transformer-based detectors, the schedule for Deformable-DETR [64] is set to 50 epochs as recommended. Obviously, our method shows significant superiority, even compared w",
+        "ded. Obviously, our method shows significant superiority, even compared with the advanced transformer-based detector DINO [59]. Besides, we have also integrated our SR-TOD with DINO, which introduces improvements of 0.2 AP and 0.9 APs. This further indicates ou"
+      ],
+      "vit": [
+        "ucting a difference map of the reconstructed image and the input, which shows high sensitivity to tiny objects. This inspires us to enhance the weak representations of tiny objects under the guidance of the difference maps. Thus, improving thevisibility",
+        "ap The downsampling process inherent to the feature extraction in the backbone network inevitably results in information loss of objects. This loss is particularly acute for tiny objects due to their restricted sizes. In this case, the weak signals of t"
+      ],
+      "yolo": [
+        "ring faster processing speeds. Representative examples of one-stage detectors include the YOLO series [4,40,41] and RetinaNet [31]. Besides, anchor-free algorithms such as FCOS [49] and FoveaBox [26] predict objects based on central points, while methods",
+        " network. Remote Sensing 13(9), 1854 (2021) 4. Bochkovskiy, A., Wang, C.Y., Liao, H.Y.M.: Yolov4: Optimal speed and accuracy of object detection. arXiv preprint arXiv:2004.10934 (2020) 5. Bosquet, B., Cores, D., Seidenari, L., Brea, V.M., Mucientes, M., ",
+        "nd object detector network. Remote Sensing12(9), 1432 (2020) 40. Redmon, J., Farhadi, A.: Yolo9000: better, faster, stronger. In: CVPR. pp. 7263\u20137271 (2017) 41. Redmon, J., Farhadi, A.: Yolov3: An incremental improvement. arXiv preprint arXiv:1804.02767 "
+      ],
+      "faster r-cnn": [
+        ".7 RetinaNet [31] 27.3 75.8 11.3 21.0 40.5 56.2 CFINet [57] 33.7 79.3 21.1 26.0 44.3 55.6 Faster R-CNN [42] 35.0 83.9 20.9 27.3 44.3 56.5 Cascade RPN [50] 35.3 83.1 22.5 27.1 45.3 58.2 Cascade R-CNN [6] 36.4 85.0 23.5 28.8 45.7 58.3 RFLA [53] 36.9 86.3 23.4 29.5",
+        "w/ SR-TOD 35.6 86.0 20.7 28.4 44.8 58.2 RetinaNet w/ SR-TOD 28.7 77.2 12.9 22.3 42.1 56.9 Faster R-CNN w/ SR-TOD 36.3 86.4 21.7 29.5 45.1 56.0 Cascade R-CNN w/ SR-TOD 38.3 87.4 25.4 30.8 47.4 59.4 DetectoRS w/ SR-TOD 38.8 87.9 26.3 31.6 47.7 59.0 RFLA w/ SR-TOD ",
+        "ts on VisDrone2019. The best results are highlighted. Method AP AP0.5 AP0.75 APvt APt APs Faster R-CNN [42] 23.9 42.2 23.8 0.1 6.5 21.1 Cascade R-CNN [6] 25.2 42.6 25.9 0.1 7.0 22.5 DetectoRS [38] 26.3 43.9 26.9 0.1 7.5 23.3 RFLA [53] 27.2 48.0 26.6 4.5 13.0 23."
+      ],
+      "detr": [
+        "NN [34], and RepPoints [55] make predictions based on keypoints. Recent detectors such as DETR [8], Deformable DETR [64], and Sparse R-CNN [47] explore new paradigms for end-to-end object detection. These algorithms commonly use FPN [30] as the neck modu",
+        "s [55] make predictions based on keypoints. Recent detectors such as DETR [8], Deformable DETR [64], and Sparse R-CNN [47] explore new paradigms for end-to-end object detection. These algorithms commonly use FPN [30] as the neck module, which allows our ",
+        "53] 36.9 86.3 23.4 29.5 45.3 58.0 DetectoRS [38] 37.9 87.4 24.8 30.5 46.9 59.3 Deformable-DETR [64] 32.6 81.9 17.3 25.3 42.3 55.8 DINO [59] 35.4 85.9 20.3 28.8 44.7 57.3 DINO w/ SR-TOD 35.6 86.0 20.7 28.4 44.8 58.2 RetinaNet w/ SR-TOD 28.7 77.2 12.9 22.3"
+      ],
+      "resnet": [
+        "s on tiny objects [11]. Prevailing detection architectures employ backbone networks, like ResNet and others [16, 22,52], for feature extraction. Nonetheless, these frameworks often implement downsampling operations aimed at eliminating noisy activations an",
+        " set to 0.005 and decays at the 8th and 11th epochs. The ImageNet [45] pre-trained model, ResNet-50, is used as the backbone. All the other parameters of baselines are set the same as default in MMdetection. Our experiments are conducted on Huawei Atlas 80"
+      ],
+      "parameters": [
+        "mputing the absolute value of each element. The optimization of the reconstruction head\u2019s parameters is achieved by com- puting the Mean Squared Error (MSE) loss between the original and reconstructed images. 3.3 Difference Map Guided Feature Enhancement Follo",
+        "s. The ImageNet [45] pre-trained model, ResNet-50, is used as the backbone. All the other parameters of baselines are set the same as default in MMdetection. Our experiments are conducted on Huawei Atlas 800 Training Server with CANN and NVIDIA RTX 3090 GPU. E"
+      ]
+    }
+  },
+  {
+    "file": "YOLOBirDrone Dataset for Bird vs Drone Detection and Classification and a YOLO based enhanced learning architecture.pdf",
+    "pages": 8,
+    "hits": {
+      "ms": [
+        " a significant safety challenge and necessitating the development of drone detection systems. Vision-based drone detection sys- tems currently have an accuracy limitation and struggle to distinguish between drones and birds, particularly when the birds",
+        "ssitating the development of drone detection systems. Vision-based drone detection sys- tems currently have an accuracy limitation and struggle to distinguish between drones and birds, particularly when the birds are small in size. This research work p",
+        "through the proposed YOLOBirDrone architecture compared to other state-of-the-art algorithms, with detection accuracy reaching approximately 85 % across various scenarios. Keywords\u2014 Drone vs. Bird Classification, YOLO, Deep learning, Small object detec"
+      ],
+      "real-time": [
+        "alized. However, their slow convergence and complex structure make them less efficient in real-time detection [26]. On the other hand, one-stage detectors, such as SSD and YOLO architectures, perform detection in a single pass and directly predict bounding bo",
+        "nisms, and feature fusion strategies [34] have been introduced for efficient detection in real-time system applications. The task of bird versus drone detection is the most challenging scenario for a detection system due to their varying shapes, sizes, distan",
+        "ented in Section 5. II. RELATED WORK The research work focuses on one-stage detectors for real-time detection and classification systems, proposing a novel YOLO architecture. In this section, an overview of different YOLO architectures is presented first. Sec"
+      ],
+      "edge": [
+        "car. A General Survey on Attention Mechanisms in Deep Learning. IEEE Transactions on Knowledge and Data Engineering, 35(4):3279\u20133298, apr 2023. [4] Gong Cheng, Xiang Yuan, Xiwen Yao, Kebing Yan, Qinghua Zeng, Xingxing Xie, and Junwei Han. Towards Large-S",
+        "ectures in Computer Vision: From YOLOv1 to YOLOv8 and YOLO-NAS. Machine Learning and Knowledge Extraction , 5(4):1680\u20131716, nov 2023. [29] Mohamed Torky, Ghada Dahy, Ashraf Darwish, and Aboul Ella Hassanein. Drones and Birds Detection Based on InceptionV"
+      ],
+      "orin": [
+        "ported. These safety and privacy issues can cause potential threats that need active monitoring for the detection and identification of unauthorized drones. The rise of drones also raises some concerns about air traffic safety, including the potential fo",
+        "- bird classification algorithm for applications such as airspace security, wildlife monitoring, and counter-UA V systems. By providing a large number of challenging and diverse samples, the dataset helps close the gap between controlled benchmark datase"
+      ],
+      "transformer": [
+        "hance the model\u2019s capabilities but is computationally expensive in nature [15]. Nowadays, transformer-attention approaches are incorporated as self- attention modules along with spatial and channel attention, such as convolutional block attention modules (CBAM)",
+        "rics is compared with existing SOTA methods, including different YOLO ar- chitectures and transformer-based architecture, RT-DETRv2 [18]. According to the literature [6], the precision of 0.677 has been achieved with the YOLOv5 and 0.782 mAP with the modified v",
+        "g, and Yi Liu. Rt-detrv2: Improved baseline with bag-of-freebies for real- time detection transformer. arXiv preprint arXiv:2407.17140 , 2024. [19] Sahaj K. Mistry, Shreyas Chatterjee, Ajeet K. Verma, Vinit Jakhetiya, Badri N. Subudhi, and Sunil Jaiswal. Drone-"
+      ],
+      "vit": [
+        "onmental protection [20]. Although drones offer several benefits, some unautho- rized activities, such as drones carrying explosive payloads or capturing audiovisual data from restricted areas, have also been reported. These safety and privacy issues ca",
+        "y Multi- Head Attention Mechanism. Computers, 13(3):83, mar 2024. [24] S Sethu Selvi, S Pavithraa, R Dharini, and E Chaitra. A Deep Learning Approach to Classify Drones and Birds. In 2022 IEEE 2nd Mysore Sub Section International Conference (MysuruCon) "
+      ],
+      "yolo": [
+        "YOLOBirDrone: Dataset for Bird vs Drone Detection and Classification and a YOLO based enhanced learning architecture Dapinder Kaur 1 IEEE Member, Neeraj Battish 2, ",
+        "YOLOBirDrone: Dataset for Bird vs Drone Detection and Classification and a YOLO based enhanced learning architecture Dapinder Kaur 1 IEEE Member, Neeraj Battish 2, Arnav Bhavsar 4, Shashi Poddar 3 Abstract\u2014 The use of aerial drones for com",
+        "birds, particularly when the birds are small in size. This research work proposes a novel YOLOBirDrone architecture that improves the detection and classification accuracy of birds and drones. YOLOBirDrone has different components, including an adaptive "
+      ],
+      "faster r-cnn": [
+        "to two-stage and one-stage detectors. Two-stage detectors, such as R-CNN, Fast R-CNN, and Faster R-CNN, perform detection in two stages: region proposals and object classi- fication. The first stage extracts the potential object regions, whereas the second stage"
+      ],
+      "detr": [
+        " methods, including different YOLO ar- chitectures and transformer-based architecture, RT-DETRv2 [18]. According to the literature [6], the precision of 0.677 has been achieved with the YOLOv5 and 0.782 mAP with the modified version of YOLOv9 [27]. This ",
+        "OLOv11 0.928 0.911 0.939 0.654 81.04 0.274 YOLOv12 0.939 0.888 0.931 0.636 77.39 0.274 RT-DETRv2 0.929 0.876 0.938 0.633 80.24 0.275 YOLOBirDrone 0.949 0.917 0.948 0.668 84.91 0.149 V. CONCLUSION This research work proposes the YOLOBirDrone archi- tectur",
+        ", 2024. [18] Wenyu Lv, Yian Zhao, Qinyao Chang, Kui Huang, Guanzhong Wang, and Yi Liu. Rt-detrv2: Improved baseline with bag-of-freebies for real- time detection transformer. arXiv preprint arXiv:2407.17140 , 2024. [19] Sahaj K. Mistry, Shreyas Chatterje"
+      ],
+      "resnet": [
+        "ones and birds, and perform better in compare to some standard architectures such as VGG, ResNet, Inception, DenseNet and Xception architectures. However, high computational complexity and limited datasets can challenge the robustness of these architecture",
+        "Ov7, any computational blocks can be incorporated. By experimenta- tion with convolution, ResNet, DarkNet, and CSPNet blocks, it has been found that the performance of CSPNet is better with ELAN and CSP depth of {2,3}. On the other hand, PGI has three main"
+      ],
+      "darknet": [
+        " and offer limited support for complex tasks. Unlike other models, YOLOv6 does not have a DarkNet- based backbone. It utilizes reparameterized VGG for feature extraction, which enhances its speed. However, it is still not capable of dealing with small objec",
+        " computational blocks can be incorporated. By experimenta- tion with convolution, ResNet, DarkNet, and CSPNet blocks, it has been found that the performance of CSPNet is better with ELAN and CSP depth of {2,3}. On the other hand, PGI has three main componen"
+      ],
+      "parameters": [
+        " small-sized ker- nels, specifically 3\u00d73 and 5\u00d75 kernels, reduces the number of trainable parameters while maintaining a higher receptive field, which yields better results without overloading the model. Assume the input feature map is X \u2208 RH\u00d7W \u00d7C, where H, W,",
+        "false positives, misses fewer objects, and hence improves its P, R, and other performance parameters, clearly seen in the results. The modules M3, M4, and M5 utilize the attention modules MPDA and RMPDA to capture local and global context information in distin"
+      ]
+    }
+  }
+]

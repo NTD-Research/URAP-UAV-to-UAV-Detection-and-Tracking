@@ -1,0 +1,28 @@
+# URAP-local NPS dataset config (generated from the official NPS videos + annotations).
+#
+# Output structure produced by `tools/prepare_transvisdrone_nps.py`:
+#   D:/URAP_datasets/TransVisDrone/NPS/
+#     AllFrames/{train,val,test}/Clip_XXX_00001.png ...
+#     NPSvisdroneStyle/{train,val,test}/labels/Clip_XXX_00000.txt ...
+#     Videos/{train,val,test}/video_length_dict.pkl
+
+path: D:/URAP_datasets/TransVisDrone/NPS/AllFrames
+train: train
+val: val
+test: test
+inference: val
+
+annotation_path: D:/URAP_datasets/TransVisDrone/NPS/NPSvisdroneStyle
+annotation_train: train/labels
+annotation_val: val/labels
+annotation_test: test/labels
+
+video_root_path: D:/URAP_datasets/TransVisDrone/NPS/Videos
+video_root_path_train: train
+video_root_path_val: val
+video_root_path_test: test
+video_root_path_inference: val
+
+nc: 1
+names: ['drone']
+
